@@ -1,11 +1,11 @@
 import { useEffect } from "react";
 import Navigation from "@/components/Navigation";
 import HeroSection from "@/components/HeroSection";
-import ExperienceSection from "@/components/ExperienceSection";
+import AboutSection from "@/components/AboutSection";
 import PortfolioSection from "@/components/PortfolioSection";
-import SkillsSection from "@/components/SkillsSection";
-import ClientsSection from "@/components/ClientsSection";
-import ContactSection from "@/components/ContactSection";
+import ServicesSection from "@/components/ServicesSection";
+import TeamSection from "@/components/TeamSection";
+import BlogSection from "@/components/BlogSection";
 import Footer from "@/components/Footer";
 
 export default function Home() {
@@ -22,7 +22,7 @@ export default function Home() {
       }, {
         scale: 1,
         rotation: 360,
-        opacity: 0.1,
+        opacity: 0.2,
         duration: 2,
         stagger: 0.2,
         ease: "back.out(1.7)"
@@ -44,17 +44,17 @@ export default function Home() {
         }
       });
 
-      // Skills animation
-      window.gsap.fromTo('.skill-card', {
+      // Section fade-in animations
+      window.gsap.fromTo('section:not(#home)', {
         y: 30,
         opacity: 0
       }, {
         y: 0,
         opacity: 1,
-        duration: 0.5,
-        stagger: 0.1,
+        duration: 0.8,
+        stagger: 0.2,
         scrollTrigger: {
-          trigger: '.skills-container',
+          trigger: 'section:not(#home)',
           start: 'top 85%',
           toggleActions: 'play none none reverse'
         }
@@ -66,11 +66,11 @@ export default function Home() {
     <div className="overflow-x-hidden">
       <Navigation />
       <HeroSection />
-      <ExperienceSection />
+      <AboutSection />
       <PortfolioSection />
-      <SkillsSection />
-      <ClientsSection />
-      <ContactSection />
+      <ServicesSection />
+      <TeamSection />
+      <BlogSection />
       <Footer />
     </div>
   );

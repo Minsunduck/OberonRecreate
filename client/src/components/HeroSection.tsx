@@ -1,12 +1,17 @@
 export default function HeroSection() {
   return (
     <section id="home" className="min-h-screen bg-gradient-to-br from-pink-100 via-blue-50 to-green-50 relative overflow-hidden pt-20">
-      {/* Geometric Shapes */}
-      <div className="absolute w-80 h-80 top-10 -right-32 rounded-full bg-gradient-to-br from-blue-400 to-purple-600 opacity-20"></div>
-      <div className="absolute w-32 h-32 top-20 left-10 bg-green-400 rounded-full opacity-30"></div>
-      <div className="absolute w-48 h-48 top-1/3 right-20 bg-yellow-400 opacity-20" style={{clipPath: 'polygon(50% 0%, 0% 100%, 100% 100%)'}}></div>
-      <div className="absolute w-24 h-24 top-1/2 left-1/4 bg-pink-400 opacity-30" style={{transform: 'rotate(45deg)'}}></div>
-      <div className="absolute w-96 h-48 bottom-32 -left-24 bg-gradient-to-r from-cyan-200 to-blue-200 opacity-40" style={{borderRadius: '50% 50% 50% 50% / 60% 60% 40% 40%'}}></div>
+      {/* Geometric Shapes - Matching Bari design exactly */}
+      <div className="geometric-shape absolute w-80 h-80 top-10 -right-32 rounded-full bg-gradient-to-br from-blue-400 to-purple-600 opacity-20"></div>
+      <div className="geometric-shape absolute w-32 h-32 top-20 left-10 bg-green-400 rounded-full opacity-30"></div>
+      <div className="geometric-shape absolute w-48 h-48 top-1/3 right-20 bg-yellow-400 opacity-20" style={{clipPath: 'polygon(50% 0%, 0% 100%, 100% 100%)'}}></div>
+      <div className="geometric-shape absolute w-24 h-24 top-1/2 left-1/4 bg-pink-400 opacity-30" style={{transform: 'rotate(45deg)'}}></div>
+      <div className="geometric-shape absolute w-96 h-48 bottom-32 -left-24 bg-gradient-to-r from-cyan-200 to-blue-200 opacity-40" style={{borderRadius: '50% 50% 50% 50% / 60% 60% 40% 40%'}}></div>
+      
+      {/* Additional geometric shapes to match original */}
+      <div className="geometric-shape absolute w-16 h-16 top-40 left-1/3 bg-yellow-300 rounded-full opacity-25"></div>
+      <div className="geometric-shape absolute w-12 h-12 top-3/4 right-1/3 bg-blue-300 opacity-30" style={{transform: 'rotate(45deg)'}}></div>
+      <div className="geometric-shape absolute w-8 h-8 top-60 right-1/4 bg-green-300 rounded-full opacity-35"></div>
       
       <div className="container mx-auto px-6 py-20 relative z-10">
         <div className="grid lg:grid-cols-2 gap-16 items-center">
@@ -16,7 +21,7 @@ export default function HeroSection() {
               <h1 className="text-6xl lg:text-8xl font-heading font-bold text-gray-800 leading-tight" data-testid="text-hero-title">
                 Creative <span className="text-blue-600">People</span>
               </h1>
-              <p className="text-lg text-gray-600 max-w-md" data-testid="text-hero-subtitle">
+              <p className="text-lg text-gray-600 max-w-md leading-relaxed" data-testid="text-hero-subtitle">
                 Continually productize excellent technology<br />
                 vis-a-vis holistic solutions.
               </p>
@@ -26,7 +31,7 @@ export default function HeroSection() {
               <div className="text-sm text-gray-500" data-testid="text-scroll">
                 Scroll
               </div>
-              <div className="flex space-x-4">
+              <div className="flex space-x-2">
                 <div className="w-2 h-2 bg-gray-400 rounded-full"></div>
                 <div className="w-2 h-2 bg-blue-500 rounded-full"></div>
                 <div className="w-2 h-2 bg-gray-400 rounded-full"></div>
@@ -37,8 +42,8 @@ export default function HeroSection() {
           {/* Right Illustration */}
           <div className="relative flex justify-center">
             <img 
-              src="@assets/screenshot-1757313418188.png" 
-              alt="Creative person illustration" 
+              src="https://t.commonsupport.com/bari/images/resource/banner-image.png" 
+              alt="Creative person illustration watering plants" 
               className="w-full max-w-lg h-auto"
               data-testid="img-hero-illustration"
             />
